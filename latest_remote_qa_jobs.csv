@@ -1,1 +1,52 @@
 Source,Company,Title,Location,Posted Date,URL,Description
+RemoteOK,Urrly,"QA Lead, AI Quality Engineering",US Only,2026-12-06,https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629,"<h1>QA Lead, AI Quality Engineering</h1>
+<p>Build the test infrastructure behind complex AI-driven workflows. This full-time, hands-on lead role is for an engineering-minded SDET who can design reusable CI test harnesses, separate deterministic assertions from scored AI evaluation, and make failures reproducible, actionable, and fast for engineers to diagnose.</p>
+<p>Youâll join a confidential AI-native healthcare technology team building enterprise-grade conversational and workflow automation systems. Your first-month target is concrete: partner with engineering to get a critical customer regression suite running in CI with reproducible data and actionable failure reporting.</p>
+<h3>What Youâll Own</h3>
+<ul>
+<li>Architect and build reusable test harnesses across APIs, integrations, end-to-end regression, distributed services, and AI-driven workflows.</li>
+<li>Create fixtures, synthetic test data, service mocks, replayable scenarios, and failure diagnostics that reduce flakiness and manual investigation.</li>
+<li>Establish deterministic checks for business rules, workflow execution, state transitions, tool actions, API behavior, and expected system outcomes.</li>
+<li>Build a separate evaluation approach for conversational quality, response accuracy, relevance, safety, and AI behavior where scored evaluation is more appropriate than pass/fail assertions.</li>
+<li>Integrate automated regression suites and quality gates into CI/CD so engineers can run tests, reproduce failures, and validate changes independently.</li>
+<li>Improve sprint execution by clarifying test ownership, QA capacity, coverage, release readiness, and handoffs throughout the development cycle.</li>
+<li>Mentor engineers and QA teammates on automation design, testability, debugging, AI-assisted testing, and shared quality ownership.</li>
+</ul>
+<h3>What Success Looks Like</h3>
+<ul>
+<li>In the first 30 days, you assess current QA workflows, identify bottlenecks, and deliver at least one CI-based regression suite for a critical customer workflow.</li>
+</ul>
+<h3>Required Qualifications</h3>
+<ul>
+<li>Bachelorâs degree in Computer Science, Software Engineering, a related technical discipline, or equivalent practical experience.</li>
+<li>8+ years of experience in software engineering, SDET, or quality engineering, including significant hands-on development and automation work.</li>
+<li>3+ years leading quality engineering initiatives, architecting test frameworks, or providing technical leadership across engineering teams.</li>
+<li>Strong programming ability in Python, TypeScript/JavaScript, Java, or a comparable modern language.</li>
+<li>Hands-on experience designing, building, and maintaining reusable test automation frameworks and infrastructure; experience operating existing tools alone is insufficient.</li>
+<li>Experience building and running a test harness for AI agents, conversational AI, or comparably complex multistep workflows in a continuous integration environment.</li>
+<li>Experience creating test fixtures, synthetic data, reproducible scenarios, and actionable failure diagnostics.</li>
+<li>Deep understanding of API testing, integration testing, distributed systems, and modern web application architectures.</li>
+<li>Experience with automation frameworks such as Playwright, Cypress, pytest, or equivalent tools.</li>
+<li>Experience integrating automated testing, regression suites, and quality gates into CI/CD pipelines.</li>
+<li>Practical use of AI coding assistants or AI-powered testing tools to improve productivity and automation effectiveness.</li>
+<li>Ability to remain deeply hands-on while setting technical direction and improving quality practices across teams.</li>
+</ul>
+<h3>Preferred Qualifications</h3>
+<ul>
+<li>Experience testing LLM-powered applications, conversational AI, agentic systems, or AI-enabled enterprise software.</li>
+<li>Familiarity with evaluation frameworks for LLMs, RAG pipelines, tool calling, and multistep AI workflows.</li>
+<li>Experience with Python-based AI applications, LangGraph, LangSmith, DeepEval, promptfoo, or similar tools.</li>
+<li>Experience with Azure, cloud-native SaaS architectures, multi-tenant platforms, or configurable enterprise workflows.</li>
+<li>Familiarity with healthcare technology, HIPAA, SOC 2, or other regulated environments.</li>
+<li>Experience testing omnichannel workflows involving SMS, email, web chat, or voice.</li>
+<li>Experience building or transforming quality engineering capabilities in a B2B SaaS or AI startup environment.</li>
+</ul>
+<h3>Location, Work Model, and Compensation</h3>
+<ul>
+<li>Full-time role.</li>
+<li>Remote anywhere in the United States.</li>
+<li>Raleigh, NC is used as the posting market only; Raleigh residency is not required.</li>
+<li>Base salary range: USD 125,000 to 155,000 yearly.</li>
+</ul>
+<p>At Urrly, fairness matters. We use AI to review every application against the same clear requirements for the role. Candidates are evaluated only on job-related factors such as skills, certifications, and experience, not personal attributes.</p>
+<p>Apply to be considered.</p><br/><br/>Please mention the word **CHERISHED** and tag RNTIuMTY1LjIxMy4xODQ= when applying to show you read the job post completely (#RNTIuMTY1LjIxMy4xODQ=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human."
